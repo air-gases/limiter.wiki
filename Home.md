@@ -1,1 +1,1 @@
-Welcome to the limiter wiki!
+Welcome to the Limiter wiki!
